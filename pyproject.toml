@@ -1,0 +1,13 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "ct-radscore"
+version = "0.1.0"
+description = "Quick CT tumor radiomics and overall survival pipeline inspired by the 2026 Frontiers CT-RadScore design."
+requires-python = ">=3.10"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
