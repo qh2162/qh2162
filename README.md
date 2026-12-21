@@ -1,6 +1,6 @@
 # Hi, I’m Qiao Huang
 
-**medical imaging + LLM agents + clinical trial design**
+**Medical imaging + LLM agents + clinical trial design**
 
 
 I build practical tools for medical imaging, machine learning, and computer vision.
