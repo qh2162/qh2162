@@ -73,5 +73,8 @@ Research code on public data. Not clinical advice, not a medical
 device, and not a trial-design recommendation for any specific
 study.
 
-Python · PyTorch · MONAI · NumPy · SimpleITK · pydicom · OpenCV ·
-Docker · Git
+## Technical stack
+
+Python · PyTorch · Hugging Face Transformers · PEFT / LoRA · TRL /
+GRPO · AWS SageMaker · MONAI · scikit-learn · NumPy · SimpleITK ·
+pydicom · OpenCV · Docker · Git
